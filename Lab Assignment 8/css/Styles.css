@@ -1,0 +1,32 @@
+#board {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    grid-gap: 10px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+#board div {
+    border: 2px solid lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+}
+
+.x {
+    color: red;
+}
+
+.o {
+    color: blue;
+}
+
+h1 {
+    text-align: center;
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
